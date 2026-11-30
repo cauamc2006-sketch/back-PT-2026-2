@@ -4,8 +4,8 @@ API REST da STOCK.IO, projeto do **Grupo 1 da CJR**. A plataforma reúne lojas e
 
 ## Colaboradores
 
-- Caua Mendes Coelho
-- Igor Dantas Araújo
+- Caua Mendes Coelho (`cauamc2006-sketch`)
+- Igor Dantas Araújo (`IgorDARAUJO`)
 - Lucas Nunes (`lucastnunes06`)
 - Matheus Moretti Soares (`Boynic3`)
 
