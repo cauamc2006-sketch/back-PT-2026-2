@@ -68,7 +68,7 @@ export class UserService {
   }
 
   async findPublicProfile(id: number) {
-    return this.findProfile(id, false);
+    return this.findProfile(id, true);
   }
 
   async findByEmail(email: string) {
